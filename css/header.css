@@ -1,0 +1,231 @@
+/* Header Styles */
+#header {
+    transition: all 0.3s ease;
+}
+
+.header-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 4rem;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.5rem;
+}
+
+.logo-container:hover {
+    background-color: rgba(59, 130, 246, 0.05);
+    transform: translateY(-1px);
+}
+
+.logo-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    background: linear-gradient(135deg, #3b82f6, #f97316);
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.logo-text {
+    font-size: 1.25rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #2563eb, #ea580c);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Desktop Navigation */
+.nav-desktop {
+    display: none;
+    gap: 2rem;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.5rem;
+    font-weight: 500;
+    color: #6b7280;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+}
+
+.nav-item:hover {
+    color: #2563eb;
+    background-color: #f3f4f6;
+}
+
+.nav-item.active {
+    background-color: #dbeafe;
+    color: #2563eb;
+}
+
+.nav-item-icon {
+    width: 1rem;
+    height: 1rem;
+}
+
+/* Mobile Menu Button */
+.mobile-menu-btn {
+    display: block;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.mobile-menu-btn:hover {
+    background-color: #f3f4f6;
+}
+
+/* Mobile Navigation */
+.nav-mobile {
+    padding: 1rem 0;
+    border-top: 1px solid #e5e7eb;
+}
+
+.nav-mobile-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.nav-mobile-item {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    font-weight: 500;
+    color: #6b7280;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    background: none;
+    border: none;
+    text-align: left;
+}
+
+.nav-mobile-item:hover {
+    color: #2563eb;
+    background-color: #f3f4f6;
+}
+
+.nav-mobile-item.active {
+    background-color: #dbeafe;
+    color: #2563eb;
+}
+
+.nav-mobile-icon {
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
+/* Responsive Design */
+@media (min-width: 1024px) {
+    .nav-desktop {
+        display: flex;
+    }
+    
+    .mobile-menu-btn {
+        display: none;
+    }
+    
+    .logo-icon {
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+    
+    .logo-text {
+        font-size: 1.25rem;
+    }
+    
+    .nav-item {
+        gap: 0.5rem;
+        padding: 0.5rem 0.75rem;
+    }
+    
+    .nav-item-text-full {
+        display: inline;
+    }
+    
+    .nav-item-text-short {
+        display: none;
+    }
+}
+
+@media (min-width: 1280px) {
+    .nav-desktop {
+        gap: 2rem;
+    }
+    
+    .nav-item {
+        gap: 0.5rem;
+        padding: 0.5rem 0.75rem;
+    }
+    
+    .nav-item-text-full {
+        display: inline;
+    }
+    
+    .nav-item-text-short {
+        display: none;
+    }
+}
+
+@media (max-width: 1023px) {
+    .nav-item-text-full {
+        display: none;
+    }
+    
+    .nav-item-text-short {
+        display: inline;
+    }
+}
+
+/* Header scroll effect */
+.header-scrolled {
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.mobile-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    z-index: 40;
+    transition: opacity 0.2s;
+}
+
+@media (max-width: 1023px) {
+    .nav-mobile {
+        z-index: 50;
+        background: #fff;
+        box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+        transition: transform 0.2s;
+    }
+}
