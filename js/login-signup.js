@@ -2,6 +2,7 @@
 const firebaseConfig = {
   apiKey: "AIzaSyCwdHsrtVAMb_m8FIoTJM39nm5ko5nR_lE",
   authDomain: "travelplatform-1d523.firebaseapp.com",
+  databaseURL: "https://travelplatform-1d523-default-rtdb.firebaseio.com/",
   projectId: "travelplatform-1d523",
   storageBucket: "travelplatform-1d523.firebasestorage.app",
   messagingSenderId: "386627698094",
@@ -13,6 +14,7 @@ if (!window.firebaseAppInstance) {
   window.firebaseAppInstance = firebase.initializeApp(firebaseConfig);
 }
 const auth = firebase.auth();
+const database = firebase.database();
 const provider = new firebase.auth.GoogleAuthProvider();
 
 // UI Elements
